@@ -166,8 +166,8 @@ Contributions are welcome! Please follow these steps:
 
 ## 👨‍💻 Author
 
-- GitHub: [@abdullahsdev](https://github.com/abdullahxdev)
-- LinkedIn: [Muhammad Abdullah](www.linkedin.com/in/mabdullahxdev)
+- GitHub: [@abdullahxdev](https://github.com/abdullahxdev)
+- LinkedIn: [@Muhammad Abdullah](www.linkedin.com/in/mabdullahxdev)
 
 
 **⭐ If you find this project helpful, please consider giving it a star!**
