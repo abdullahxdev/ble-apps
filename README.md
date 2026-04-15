@@ -2,6 +2,10 @@
 
 A comprehensive Android BLE (Bluetooth Low Energy) project demonstrating device-to-device communication using the standard Battery Service (UUID 0x180F). This project consists of two Kotlin-based Android applications that communicate wirelessly.
 
+
+<img width="540" height="1200" alt="image" src="https://github.com/user-attachments/assets/39bb7d50-8523-4df3-8328-5bfa14c0b508" />
+
+
 ## 📱 Project Overview
 
 This project simulates real-world IoT communication patterns between wearable devices and companion apps:
